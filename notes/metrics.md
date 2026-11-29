@@ -269,3 +269,7 @@ LESSON: shorter alone did NOT fix it: the 41 s Black Friday Reel had our worst d
 |---|---|---|---|---|---|---|---|
 | 11-26 Black Friday Reel DgN4plIu09j (42 h) | 477 | 294 | 0 | 2 | 18 | 5.8 s | 70.1% |
 LESSON: Black Friday Reel stalled at ~300 reach (lowest of the face Reels); no reply yet to the 11-27 SpaceX 1M-satellites script. Re-offer it with a fresher angle if one exists, and keep the frame-1 'whoa' number. No unanswered comments.
+
+## 2026-11-29 run (Sun; followers 1,891; no post since 11-26)
+- 11-26 Black Friday Reel (66 h): 484 views, 299 reach, 0 shares, 2 saves, 19 likes, 6.0 s avg watch, 69.1% skip.
+LESSON: 3 days without a post; owner hasn't recorded the SpaceX or Apple-vs-OpenAI scripts. Keep scripts ready-to-record (≤100 words) and keep earlier ones on offer only while they're still fresh. No new comments.
