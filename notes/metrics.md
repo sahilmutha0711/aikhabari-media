@@ -273,3 +273,12 @@ LESSON: Black Friday Reel stalled at ~300 reach (lowest of the face Reels); no r
 ## 2026-11-29 run (Sun; followers 1,891; no post since 11-26)
 - 11-26 Black Friday Reel (66 h): 484 views, 299 reach, 0 shares, 2 saves, 19 likes, 6.0 s avg watch, 69.1% skip.
 LESSON: 3 days without a post; owner hasn't recorded the SpaceX or Apple-vs-OpenAI scripts. Keep scripts ready-to-record (≤100 words) and keep earlier ones on offer only while they're still fresh. No new comments.
+
+## 2026-11-30 run (Mon; followers 1,892; no post since 11-26) — weekly summary
+| post | reach | shares | saves | likes | avg watch | skip |
+|---|---|---|---|---|---|---|
+| 11-22 Riemann | 1,282 | 4 | 7 | 42 | 12.5 s | 52.1% |
+| 11-23 Nvidia/Jensen | 1,398 | 1 | 2 | 40 | 11.1 s | 62.4% |
+| 11-24 AI music | 1,126 | 4 | 2 | 32 | 8.7 s | 57.5% |
+| 11-26 Black Friday | 308 | 0 | 2 | 20 | 6.1 s | 69.3% |
+LESSON: the 'explain a big idea simply' Reel (Riemann) had the lowest skip, best watch time and most saves; the warning/scam Reel was the weakest. 4 days with no post is now the biggest drag, so make a script quick to record (≤90 words) and ready the same morning.
