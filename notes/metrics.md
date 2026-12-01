@@ -285,3 +285,4 @@ LESSON: the 'explain a big idea simply' Reel (Riemann) had the lowest skip, best
 
 ## 2026-12-01 run (Tue; followers 1,887, -5; no post since 11-26)
 LESSON: 5 days without a post and followers are now slipping. Owner has the tagged Apple-vs-OpenAI script (11-30); waiting for his recording. No new comments.
+- 12-01 POSTED: ChatGPT 'so sure' explainer Reel Dga2XetBSqV (17918847363507755), 48 s, 1:00 PM PT; first comment 18039540617883088. First pure 'educate' Reel since Riemann — compare skip/saves vs Riemann (52% skip, 7 saves).
