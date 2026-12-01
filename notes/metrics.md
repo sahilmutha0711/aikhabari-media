@@ -282,3 +282,6 @@ LESSON: 3 days without a post; owner hasn't recorded the SpaceX or Apple-vs-Open
 | 11-24 AI music | 1,126 | 4 | 2 | 32 | 8.7 s | 57.5% |
 | 11-26 Black Friday | 308 | 0 | 2 | 20 | 6.1 s | 69.3% |
 LESSON: the 'explain a big idea simply' Reel (Riemann) had the lowest skip, best watch time and most saves; the warning/scam Reel was the weakest. 4 days with no post is now the biggest drag, so make a script quick to record (≤90 words) and ready the same morning.
+
+## 2026-12-01 run (Tue; followers 1,887, -5; no post since 11-26)
+LESSON: 5 days without a post and followers are now slipping. Owner has the tagged Apple-vs-OpenAI script (11-30); waiting for his recording. No new comments.
