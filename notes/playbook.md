@@ -146,6 +146,7 @@ Carousel formats that drive saves AND shares: tool-swap tables ("Paying for X? U
 - Repo hygiene: after every post of the day is live, delete that day's media and squash history (see daily message).
 
 ## 8. Feedback log (newest first) — add a line every time the owner reacts
+- 12-01 (owner, ChatGPT-guessing hook): prefers a personal, first-person curiosity hook for explainers ('I always wondered why ChatGPT is so sure of its answers… even when it's wrong') over 'Have you ever wondered…' or punchy controversial lines.
 - 12-01 (owner): wants EDUCATIONAL AI explainers too; picked 'why ChatGPT gets things wrong confidently'. Use easy, soft words (say 'guesses', not 'makes things up'), but make the hook more controversial; ~40 s tagged script.
 - 11-30 (owner, scripts): rejected the Cyber Monday 'big numbers' script ('just the numbers are not relevant', not informative). Picked Apple vs OpenAI countersuit; asked for a proper STORY that is easy to understand, with section TAGS before every line ([HOOK · FACE], [SHARE LINE · FACE], [STORY · B-ROLL: …], [TWIST], [CONFLICT], [OTHER SIDE], [END · FACE · SMART LINE]). Hook should open on the conflict itself ('Apple is suing OpenAI… and now OpenAI is suing Apple back'). Always send scripts in this tagged format.
 - 11-26 (owner, Black Friday reel): palette rule = pick from his previously selected palettes but NOT the last two used (rotation). Face only in hook + 3-tips ending. Recorded our ≤35 s script (final 41 s). Approved, scheduled 1 PM PT.
