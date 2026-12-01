@@ -1,0 +1,13 @@
+I always wondered why ChatGPT sounds so sure… even when it's wrong 🤔
+
+OpenAI's own research explains it: AI gets scored like a multiple-choice exam. Leave it blank = zero points. Guess = you might get lucky. So models learn to guess, and sound sure doing it.
+
+In OpenAI's test, an older model that almost never said "I don't know" got 75% of answers wrong. A newer one that admitted it more often: 26% wrong.
+
+Tip: ask "How sure are you? Show me the source."
+
+Send this to the friend who trusts every ChatGPT answer.
+Has ChatGPT ever confidently told you something wrong? 👇
+
+why ChatGPT is wrong · AI hallucinations explained · ChatGPT tips
+#chatgpt #ai #openai #aitips #learnai
