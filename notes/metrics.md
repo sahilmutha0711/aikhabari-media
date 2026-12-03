@@ -292,3 +292,7 @@ LESSON: 5 days without a post and followers are now slipping. Owner has the tagg
 |---|---|---|---|---|---|---|
 | 12-01 ChatGPT 'so sure' explainer Dga2XetBSqV (18 h, 48 s) | 1,214 | 4 | 3 | 35 | 11.9 s | 50.4% |
 LESSON: best day-1 in weeks: lowest skip rate ever (50.4% vs Black Friday 70%), 4x Black Friday reach, after 5 dark days. The first-person curiosity hook + 'explain one idea simply' format works; keep making educational explainers (with a fresh news peg when possible). No comments to answer.
+
+## 2026-12-03 run (Thu; followers 1,888; no post 12-02)
+- 12-01 ChatGPT explainer (42 h): 1,597 views, 1,240 reach, 4 shares, 3 saves, 39 likes, 11.8 s avg watch, 51.0% skip.
+LESSON: explainer held its 51% skip; owner is now on the Buffett script (soft-sorrow opener + deeper facts). No new comments.
