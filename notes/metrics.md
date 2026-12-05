@@ -301,3 +301,10 @@ LESSON: explainer held its 51% skip; owner is now on the Buffett script (soft-so
 - 12-01 ChatGPT explainer (66 h): 1,611 views, 1,243 reach, 4 shares, 3 saves, 41 likes, 11.8 s, 51.1% skip — plateaued.
 LESSON: 3 days without a post again. Two scripts are ready for the owner (Buffett 'what happens now', 'AI resignation joke' story). The evergreen story Reel is the safest to record next; Buffett is aging (3 days).
 - 12-04 POSTED: robot-love story Reel Dgivrh5B9aL (18228954844339376), 55 s, ~2:15 PM PT Fri, first comment 18084051314398373. First owner 'story' Reel with music bed + 1.15x — compare skip/watch vs ChatGPT explainer (51% skip).
+
+## 2026-12-05 run (Sat; followers 1,905, +17 since 12-04 — biggest jump in weeks)
+| post | views | reach | shares | saves | likes | avg watch | skip |
+|---|---|---|---|---|---|---|---|
+| 12-04 China robot-love story Reel Dgivrh5B9aL (17 h, 55 s, 1.15x, music) | 1,261 | 985 | 2 | 2 | 30 | 11.8 s | 57.2% |
+| 12-01 ChatGPT explainer (4 d) | — | 1,264 | 4 | 3 | — | 11.8 s | 51.0% |
+LESSON: the story Reel drew our first laughing comments (3) and +17 followers overnight; watch time matched the explainer (11.8 s) but skip was higher (57% vs 51%), likely because frame 1 had no on-screen hook text (owner wants face windows caption-only). Keep the face clean, but make his FIRST spoken line the hook word-for-word, and use a bold cover. Replied to 3 comments.
