@@ -308,3 +308,7 @@ LESSON: 3 days without a post again. Two scripts are ready for the owner (Buffet
 | 12-04 China robot-love story Reel Dgivrh5B9aL (17 h, 55 s, 1.15x, music) | 1,261 | 985 | 2 | 2 | 30 | 11.8 s | 57.2% |
 | 12-01 ChatGPT explainer (4 d) | — | 1,264 | 4 | 3 | — | 11.8 s | 51.0% |
 LESSON: the story Reel drew our first laughing comments (3) and +17 followers overnight; watch time matched the explainer (11.8 s) but skip was higher (57% vs 51%), likely because frame 1 had no on-screen hook text (owner wants face windows caption-only). Keep the face clean, but make his FIRST spoken line the hook word-for-word, and use a bold cover. Replied to 3 comments.
+
+## 2026-12-06 run (Sun; followers 1,902, -3 after the +17 jump)
+- 12-04 robot-love story Reel (41 h): 1,426 views, 1,105 reach, 2 shares, 2 saves, 34 likes, 11.8 s, 57.6% skip, 9 comments (friends tagging each other — a real share signal).
+LESSON: story + humour drives comments/tags more than explainers; explainers drive saves. Alternate the two. Owner has the Ergo competition script to record.
