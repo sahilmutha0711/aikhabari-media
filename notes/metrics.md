@@ -312,3 +312,4 @@ LESSON: the story Reel drew our first laughing comments (3) and +17 followers ov
 ## 2026-12-06 run (Sun; followers 1,902, -3 after the +17 jump)
 - 12-04 robot-love story Reel (41 h): 1,426 views, 1,105 reach, 2 shares, 2 saves, 34 likes, 11.8 s, 57.6% skip, 9 comments (friends tagging each other — a real share signal).
 LESSON: story + humour drives comments/tags more than explainers; explainers drive saves. Alternate the two. Owner has the Ergo competition script to record.
+- 12-06 POSTED: Amazon Ergo Reel Dgn9SC0hqbJ (17916609204568331), 72.7 s, ~2:45 PM PT Sunday, first comment 18047257517834634 (where to try + sources). New design system test (Saffron neo-brutalist) — compare skip/watch vs robot-love (57.6%) and ChatGPT (51%).
