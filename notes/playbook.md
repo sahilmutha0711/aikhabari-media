@@ -1,3 +1,5 @@
+> **COMMENT REPLIES PAUSED (owner, 2026-12-07):** do NOT reply to any comments on any post, new or old, until the owner says to restart. This overrides step 2b of the daily-run message. Still post our own first comment (sources/credits) on new posts after publishing.
+
 # THE AI KHABARI — Content Playbook (single source of truth)
 Read this FIRST before making any Reel, carousel or cover. Where older notes (style.md, the daily message) disagree, THIS FILE WINS. After every round of owner feedback, update this file and the feedback log at the bottom in the same session.
 
@@ -146,6 +148,7 @@ Carousel formats that drive saves AND shares: tool-swap tables ("Paying for X? U
 - Repo hygiene: after every post of the day is live, delete that day's media and squash history (see daily message).
 
 ## 8. Feedback log (newest first) — add a line every time the owner reacts
+- 12-07 (owner): "for now stop replying to comments on any posts and earlier posts". Comment replies are PAUSED until he says otherwise (rule added at the top of this file).
 - 12-07 (owner, RSA cover pick): chose the NO-FACE cover: a big glowing lime padlock on a dark grid with 'RSA-2048 ISN'T DEAD. / IT'S BEING REPLACED 🔐'. Covers should use FEW but SPECIFIC words ('The internet is wrong' alone was too vague) with a surprising contrarian angle, big type, and the key term (RSA-2048) on the cover. Posted 1 PM PT.
 - 12-07 (owner, RSA cover): rejected a cover where his face looked confused. Pick a confident or half-smiling frame (scan the ending lines). Send 2 cover options: one with his face, one without. Cover angle must be DIFFERENT from what everyone else posts (e.g. 'Everyone got this wrong… so why is every big company changing its locks?'), not the generic headline, but still only as strong as the facts ('nobody confirmed it', not 'wasn't cracked').
 - 12-07 (owner, RSA Reel edit): face only in hook + ending. Wants the maths SHOWN on screen so anyone gets it (7 × 13 = 91, then 91 = ? × ?, guesses ticking), plus dark backgrounds, better colours and fonts, and the right B-roll for each line. Built 'Terminal Lime': Matrix Lime palette, Tektur + JetBrains Mono + Instrument Sans, terminal-window cards with title-bar dots, lime chips with DARK text, a dark grid board for the maths, terminal captions (> prompt, full line with upcoming words dimmed, current word in a lime chip, blinking cursor), and a 01/02/03 chapter pill row. Original pace, Blade Runner 2049 music bed.
