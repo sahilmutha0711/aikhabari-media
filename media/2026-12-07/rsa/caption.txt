@@ -1,0 +1,19 @@
+"RSA-2048 is broken" 😱 Is the lock behind your bank, passwords and Bitcoin really cracked? Here's the real story 👇
+
+🔐 RSA = one of the internet's most famous locks (that little 🔒 in your browser)
+🧮 7 × 13 = 91 is easy. 91 = ? × ? is hard. RSA uses that trick with 600+ digit numbers
+🚨 A rumour said AI cracked it → Bitcoin fell up to 14% in a day
+✅ What's confirmed: OpenAI & Anthropic found weak spots in SOME internet locks. Nobody has confirmed RSA-2048 is cracked, and the US government says there's no immediate danger to you
+⚠️ But everyone is switching to newer "post-quantum" locks, and Chrome drops one old lock type in March 2027
+
+Easy tip: keep your phone, laptop, apps and browser updated. That's how the new locks reach you.
+
+📲 Send this to the friend who panic-sold his Bitcoin 😅
+
+Should the internet have switched locks years ago? 👇
+
+Made with Claude (Anthropic's AI), so we're not neutral. Not financial advice.
+
+RSA-2048 explained · is encryption broken · AI cracked encryption
+
+#RSA #Cybersecurity #AINews #Encryption #Bitcoin
