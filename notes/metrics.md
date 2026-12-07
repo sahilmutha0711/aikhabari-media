@@ -313,3 +313,11 @@ LESSON: the story Reel drew our first laughing comments (3) and +17 followers ov
 - 12-04 robot-love story Reel (41 h): 1,426 views, 1,105 reach, 2 shares, 2 saves, 34 likes, 11.8 s, 57.6% skip, 9 comments (friends tagging each other — a real share signal).
 LESSON: story + humour drives comments/tags more than explainers; explainers drive saves. Alternate the two. Owner has the Ergo competition script to record.
 - 12-06 POSTED: Amazon Ergo Reel Dgn9SC0hqbJ (17916609204568331), 72.7 s, ~2:45 PM PT Sunday, first comment 18047257517834634 (where to try + sources). New design system test (Saffron neo-brutalist) — compare skip/watch vs robot-love (57.6%) and ChatGPT (51%).
+
+## 2026-12-07 run (Mon; followers 1,904, +2) — weekly summary
+| post | views | reach | shares | saves | likes | comments | avg watch | skip |
+|---|---|---|---|---|---|---|---|---|
+| 12-06 Amazon Ergo 'AI war' Reel Dgn9SC0hqbJ (~16 h, 72.7 s, original pace) | 1,955 | 1,556 | 9 | 8 | 42 | 1 | 17.2 s | 51.8% |
+| 12-04 robot-love story Reel (3 d) | 1,442 | 1,108 | 2 | 2 | 35 | 11 | 11.8 s | 57.7% |
+| 12-01 ChatGPT explainer (6 d) | 1,675 | 1,284 | 4 | 3 | 42 | 1 | 11.7 s | 51.2% |
+LESSON: Ergo beat everything in under a day: most shares (9) and saves (8) ever on a Reel, +46% watch time (17.2 s vs 11.8 s) at his ORIGINAL pace. The 'AI war' framing + practical 'where to use it / the catch' + funky desi words is the winning formula: give tomorrow's script the same rivalry + practical-takeaway shape (on a different brand). Replied to 1 comment (neerajbhandari_27).
