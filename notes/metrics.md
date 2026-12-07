@@ -321,3 +321,4 @@ LESSON: story + humour drives comments/tags more than explainers; explainers dri
 | 12-04 robot-love story Reel (3 d) | 1,442 | 1,108 | 2 | 2 | 35 | 11 | 11.8 s | 57.7% |
 | 12-01 ChatGPT explainer (6 d) | 1,675 | 1,284 | 4 | 3 | 42 | 1 | 11.7 s | 51.2% |
 LESSON: Ergo beat everything in under a day: most shares (9) and saves (8) ever on a Reel, +46% watch time (17.2 s vs 11.8 s) at his ORIGINAL pace. The 'AI war' framing + practical 'where to use it / the catch' + funky desi words is the winning formula: give tomorrow's script the same rivalry + practical-takeaway shape (on a different brand). Replied to 1 comment (neerajbhandari_27).
+- 12-07 POSTED: RSA-2048 myth-check Reel DgqVKEAh1nb (17993668566085591), 99.3 s, 1:00 PM PT Mon, first comment 17912387289332427 (sources + photo credits). New 'Terminal Lime' design + no-face padlock cover ('RSA-2048 isn't dead. It's being replaced'). Longest Reel yet: watch skip and avg watch vs Ergo (51.8%, 17.2 s).
