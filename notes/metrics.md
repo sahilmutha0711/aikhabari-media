@@ -322,3 +322,12 @@ LESSON: story + humour drives comments/tags more than explainers; explainers dri
 | 12-01 ChatGPT explainer (6 d) | 1,675 | 1,284 | 4 | 3 | 42 | 1 | 11.7 s | 51.2% |
 LESSON: Ergo beat everything in under a day: most shares (9) and saves (8) ever on a Reel, +46% watch time (17.2 s vs 11.8 s) at his ORIGINAL pace. The 'AI war' framing + practical 'where to use it / the catch' + funky desi words is the winning formula: give tomorrow's script the same rivalry + practical-takeaway shape (on a different brand). Replied to 1 comment (neerajbhandari_27).
 - 12-07 POSTED: RSA-2048 myth-check Reel DgqVKEAh1nb (17993668566085591), 99.3 s, 1:00 PM PT Mon, first comment 17912387289332427 (sources + photo credits). New 'Terminal Lime' design + no-face padlock cover ('RSA-2048 isn't dead. It's being replaced'). Longest Reel yet: watch skip and avg watch vs Ergo (51.8%, 17.2 s).
+
+## 2026-12-08 run (followers 1,909, +5)
+| post | views | reach | shares | saves | likes | comments | avg watch | skip |
+|---|---|---|---|---|---|---|---|---|
+| 12-07 RSA-2048 myth-check DgqVKEAh1nb (~18 h, 99 s) | 1,600 | 1,294 | 6 | 6 | 30 | 1 | 19.7 s | 52.3% |
+| 12-06 Ergo (2 d) | 2,221 | 1,758 | 9 | 8 | 46 | 2 | 16.4 s | 52.8% |
+| 12-04 robot-love (4 d) | 1,457 | 1,121 | 2 | 2 | 35 | 14 | 11.9 s | 57.8% |
+| 12-01 ChatGPT (7 d) | 1,687 | 1,297 | 4 | 3 | 43 | 1 | 11.7 s | 51.1% |
+LESSON: RSA got our best avg watch yet (19.7 s) at 99 s long, with skip no worse than Ergo, and 6 shares + 6 saves in 18 h. 'Myth-check with visual maths' works as well as 'AI war'. Keep the practical explainer + contrarian, fact-safe angle; a long Reel is OK when every beat has a visual. Comment replies paused per owner.
