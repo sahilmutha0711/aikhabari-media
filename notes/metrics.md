@@ -331,3 +331,11 @@ LESSON: Ergo beat everything in under a day: most shares (9) and saves (8) ever 
 | 12-04 robot-love (4 d) | 1,457 | 1,121 | 2 | 2 | 35 | 14 | 11.9 s | 57.8% |
 | 12-01 ChatGPT (7 d) | 1,687 | 1,297 | 4 | 3 | 43 | 1 | 11.7 s | 51.1% |
 LESSON: RSA got our best avg watch yet (19.7 s) at 99 s long, with skip no worse than Ergo, and 6 shares + 6 saves in 18 h. 'Myth-check with visual maths' works as well as 'AI war'. Keep the practical explainer + contrarian, fact-safe angle; a long Reel is OK when every beat has a visual. Comment replies paused per owner.
+
+## 2026-12-09 run (followers 1,908, -1; no new post since 12-07)
+| post | views | reach | shares | saves | likes | comments | avg watch | skip |
+|---|---|---|---|---|---|---|---|---|
+| 12-07 RSA-2048 (2 d) | 1,648 | 1,320 | 6 | 6 | 35 | 1 | 19.3 s | 53.2% |
+| 12-06 Ergo (3 d) | 2,232 | 1,765 | 9 | 8 | 48 | 2 | 16.3 s | 52.8% |
+| 12-04 robot-love (5 d) | 1,468 | 1,122 | 2 | 2 | 36 | 14 | 11.8 s | 57.9% |
+LESSON: reach flattens after ~2 days and followers stall on days we don't post, so keep a recorded script ready. Owner asked for 'how it works' explainers: lead with the best-researched explainer today.
