@@ -339,3 +339,7 @@ LESSON: RSA got our best avg watch yet (19.7 s) at 99 s long, with skip no worse
 | 12-06 Ergo (3 d) | 2,232 | 1,765 | 9 | 8 | 48 | 2 | 16.3 s | 52.8% |
 | 12-04 robot-love (5 d) | 1,468 | 1,122 | 2 | 2 | 36 | 14 | 11.8 s | 57.9% |
 LESSON: reach flattens after ~2 days and followers stall on days we don't post, so keep a recorded script ready. Owner asked for 'how it works' explainers: lead with the best-researched explainer today.
+
+## 2026-12-10 run (followers 1,912, +4; no new post since 12-07)
+- RSA (3 d): 1,658 views, 1,322 reach, 6 shares, 6 saves, 19.2 s avg watch, 53.3% skip. Flat since day 2.
+LESSON: 3 days without a post means reach has stalled. The AI-resume Reel (v2 edit + hack cover) is ready and waiting for the owner's 'post', so ship it today; next explainer from the idea list (#2 Nvidia/GPU) once it's live. Comment replies still paused.
