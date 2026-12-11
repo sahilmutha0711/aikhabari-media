@@ -343,3 +343,10 @@ LESSON: reach flattens after ~2 days and followers stall on days we don't post, 
 ## 2026-12-10 run (followers 1,912, +4; no new post since 12-07)
 - RSA (3 d): 1,658 views, 1,322 reach, 6 shares, 6 saves, 19.2 s avg watch, 53.3% skip. Flat since day 2.
 LESSON: 3 days without a post means reach has stalled. The AI-resume Reel (v2 edit + hack cover) is ready and waiting for the owner's 'post', so ship it today; next explainer from the idea list (#2 Nvidia/GPU) once it's live. Comment replies still paused.
+
+## 2026-12-11 run (followers 1,914)
+| post | views | reach | shares | saves | likes | comments | avg watch | skip |
+|---|---|---|---|---|---|---|---|---|
+| 12-09 AI-resume Reel DgvqRFXI86M (owner posted 2:34 PM PT; ElevenLabs owner voice, no face, 71 s) | 1,517 | 1,232 | 16 | 36 | 13 | 0 | 12.3 s | 74.9% |
+| 12-07 RSA (4 d) | 1,665 | 1,326 | 6 | 6 | n/a | n/a | 19.2 s | 53.4% |
+LESSON: the resume 'hack' Reel set records for SAVES (36, 4.5x the old best) and SHARES (16): practical job/how-to value is the strongest save/share driver we've found. But skip was 74.9% (vs ~52%) and watch only 12.3 s, so the first seconds lose people (no face + AI voice + text-heavy opener). Next: same practical-hack topics, with the owner's FACE plus one bold visual in the first 2 s.
