@@ -350,3 +350,8 @@ LESSON: 3 days without a post means reach has stalled. The AI-resume Reel (v2 ed
 | 12-09 AI-resume Reel DgvqRFXI86M (owner posted 2:34 PM PT; ElevenLabs owner voice, no face, 71 s) | 1,517 | 1,232 | 16 | 36 | 13 | 0 | 12.3 s | 74.9% |
 | 12-07 RSA (4 d) | 1,665 | 1,326 | 6 | 6 | n/a | n/a | 19.2 s | 53.4% |
 LESSON: the resume 'hack' Reel set records for SAVES (36, 4.5x the old best) and SHARES (16): practical job/how-to value is the strongest save/share driver we've found. But skip was 74.9% (vs ~52%) and watch only 12.3 s, so the first seconds lose people (no face + AI voice + text-heavy opener). Next: same practical-hack topics, with the owner's FACE plus one bold visual in the first 2 s.
+
+## 2026-12-12 run (Sat; no new post since 12-09)
+- 12-09 AI-resume (3 d): 1,534 views, 1,247 reach, 16 shares, 36 saves, 15 likes, 12.3 s, 74.5% skip. Flat since day 2.
+- 12-07 RSA (5 d): 1,667 views, 1,326 reach, 6 shares, 6 saves, 19.2 s, 53.4% skip. Flat.
+LESSON: 3 days without a post again, so reach has stalled. Send the owner a recordable face-first script today (company news with a practical 'what you can do' ending, which drives saves). Comment replies still paused.
