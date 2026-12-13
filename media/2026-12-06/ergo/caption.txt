@@ -1,0 +1,16 @@
+Amazon just entered the AI war with a 1.1-trillion-parameter model… and gave it away for free 🎁
+
+Ergo isn't a chatbot. It's an AI developer: writes code, fixes bugs, runs long tasks on its own.
+✓ Free to download, train on your data, put in your app and sell
+✗ But it's ~600 GB. Running it needs an 8-GPU Nvidia server (~$63/hr to rent on AWS ≈ $46K/month)
+☁️ Or use it on Amazon's cloud (Bedrock): $1 in / $3 out per million tokens, vs $4 / $20 for Claude Opus 5.5
+🧠 Beats Opus 5.5 on a couple of coding tests, behind on most
+
+The model is free. The cash counter is Amazon's.
+Send this to everyone in tech.
+Would you run Ergo or stick with ChatGPT/Claude? 👇
+
+Amazon Ergo · open-weight AI model · AWS Bedrock
+Made with Claude (Anthropic's AI), so we're not neutral.
+Music: Echo Sax End Looped by Caleb Arredondo
+#amazon #ai #chatgpt #claude #aws
