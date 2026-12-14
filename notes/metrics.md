@@ -360,3 +360,9 @@ LESSON: 3 days without a post again, so reach has stalled. Send the owner a reco
 - 12-12 Passport leak Reel (owner posted 12:57 PM PT; ~18 h): 1,675 views, 1,524 reach (best 1-day reach), 35.2% skip (BEST EVER, was 74.5% on resume), 15.5 s avg watch of 63 s, 0 shares, 4 saves, 2 likes.
 - 12-09 AI-resume: 1,551 views, 1,256 reach, 16 shares, 36 saves (flat).
 LESSON: face plus a famous name plus a giant hook in frame 1 fixed the skip rate. But 63 s is too long: the average viewer leaves at about 15 s, well before the tips at 49 s, so there were no shares or saves. Next: 35-40 s, give the "what you should do" payoff by about 20 s, and keep the famous names in the hook.
+
+## 2026-12-14 run (Mon; weekly)
+- 12-12 Passport (2 d): 2,060 views, 1,742 reach, 1 share, 6 saves, 25 likes, 15.1 s, 38.1% skip.
+- 12-09 Resume: 1,571 views, 1,269 reach, 16 shares, 36 saves. 12-07 RSA: 1,695 views, 1,335 reach, 6 shares, 6 saves.
+WEEK 12-07..12-13: 3 Reels, ~4.3k reach total. Best reach + skip = passport (face + famous names). Best shares/saves = resume (practical how-to for job seekers).
+LESSON: combine the two. A face-first hook with a visible scene, the practical steps by about 20 s, 35-45 s total, so the first story-format Reel (playbook §000) can get both reach and saves.
