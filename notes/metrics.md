@@ -366,3 +366,7 @@ LESSON: face plus a famous name plus a giant hook in frame 1 fixed the skip rate
 - 12-09 Resume: 1,571 views, 1,269 reach, 16 shares, 36 saves. 12-07 RSA: 1,695 views, 1,335 reach, 6 shares, 6 saves.
 WEEK 12-07..12-13: 3 Reels, ~4.3k reach total. Best reach + skip = passport (face + famous names). Best shares/saves = resume (practical how-to for job seekers).
 LESSON: combine the two. A face-first hook with a visible scene, the practical steps by about 20 s, 35-45 s total, so the first story-format Reel (playbook §000) can get both reach and saves.
+
+## 2026-12-15 run (Tue; no new post since 12-12)
+- 12-12 Passport (3 d): 2,088 views, 1,763 reach, 1 share, 6 saves, 28 likes, 15.0 s, 38.4% skip. Flat.
+LESSON: a 3-day gap again. Today is the first Interview Tuesday, and the story-format script (cut the AI bill in half) is ready. Push the owner to record it today, with a search-phrase caption line 1 (psychology 12-15), because how-to Reels get found in search later.
