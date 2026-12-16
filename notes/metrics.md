@@ -370,3 +370,8 @@ LESSON: combine the two. A face-first hook with a visible scene, the practical s
 ## 2026-12-15 run (Tue; no new post since 12-12)
 - 12-12 Passport (3 d): 2,088 views, 1,763 reach, 1 share, 6 saves, 28 likes, 15.0 s, 38.4% skip. Flat.
 LESSON: a 3-day gap again. Today is the first Interview Tuesday, and the story-format script (cut the AI bill in half) is ready. Push the owner to record it today, with a search-phrase caption line 1 (psychology 12-15), because how-to Reels get found in search later.
+
+## 2026-12-16 run (Wed)
+- 12-15 Interview Tuesday #1, TRIAL Reel shown to non-followers only (~17.5 h): 1,656 views, 1,420 reach, 3 shares, 11 saves, 27 likes, 11.4 s avg watch of 80 s, 59.6% skip.
+- 12-12 Passport: 2,116 views, 1,777 reach, 1 share, 6 saves (flat).
+LESSON: the trial reached almost as many people as our best normal day-1 (passport 1,524), all of them new, with roughly 2x the saves, so graduate it. But only 11 s of 80 s is watched on average and 60% skip with strangers, so the opening has to hook non-followers faster: first frame = the result ("$50K → $15K") plus the job angle, and keep Interview Tuesday to about 45-55 s.
