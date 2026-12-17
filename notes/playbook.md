@@ -156,6 +156,7 @@ Carousel formats that drive saves AND shares: tool-swap tables ("Paying for X? U
 - Repo hygiene: after every post of the day is live, delete that day's media and squash history (see daily message).
 
 ## 8. Feedback log (newest first) — add a line every time the owner reacts
+- 12-17 (owner): wants finance stories too (picked Oracle). Asked to dig deeper for 'dopamine hit' facts we can say right from the hook (shocking contrasts like richest-man-for-a-day vs down two-thirds), told as a story.
 - 12-15 (owner): post Interview Tuesday #1 as a TRIAL Reel with MANUAL graduation (he taps 'Share to everyone'). Captions should use trending search words: 'viral interview question', 'job interview', 'interview tips', 'trending'.
 - 12-15 (owner, IT#1 edit): trimmed his 1:41 take to 1:20 by removing WHOLE points only (Lastly plus the TTL twist), cut in natural pauses. Face only in the hook and from the result to the end; everything between is B-roll. Wants dark purple-black aurora backgrounds like the Partner Foundations demo, glass boxes/circles with proper pop-ups, relevant photos (call centre, server racks, hospital desk) and no random stuff. Never touch footage brightness. LESSON: white text over his bright wall washes out in HLG, so always put a dark plate behind face-window text and use opaque dark glass for cards.
 - 12-15 (owner): switch points with spoken signposts: 'Firstly... Secondly... Thirdly... Lastly...'. Each point: what to do -> 'In most cases...' plus 2-3 examples -> 'I would use <tool> here, as it does ...' -> result.
