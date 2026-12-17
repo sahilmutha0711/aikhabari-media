@@ -375,3 +375,7 @@ LESSON: a 3-day gap again. Today is the first Interview Tuesday, and the story-f
 - 12-15 Interview Tuesday #1, TRIAL Reel shown to non-followers only (~17.5 h): 1,656 views, 1,420 reach, 3 shares, 11 saves, 27 likes, 11.4 s avg watch of 80 s, 59.6% skip.
 - 12-12 Passport: 2,116 views, 1,777 reach, 1 share, 6 saves (flat).
 LESSON: the trial reached almost as many people as our best normal day-1 (passport 1,524), all of them new, with roughly 2x the saves, so graduate it. But only 11 s of 80 s is watched on average and 60% skip with strangers, so the opening has to hook non-followers faster: first frame = the result ("$50K → $15K") plus the job angle, and keep Interview Tuesday to about 45-55 s.
+
+## 2026-12-17 run (Thu)
+- 12-15 IT#1 trial (~41 h): 1,801 views, 1,503 reach (+83 since yesterday), 3 shares, 11 saves, 36 likes, 11.3 s, 60.6% skip.
+LESSON: the trial's reach to non-followers has levelled off. If the owner graduates it, followers will see it. Next trial: change ONE thing, the topic-first frame-1 text ("AI ENGINEER INTERVIEW: CUT A $50K AI BILL"), and compare skip with this trial's 60.6%, per psychology 12-17.
