@@ -379,3 +379,7 @@ LESSON: the trial reached almost as many people as our best normal day-1 (passpo
 ## 2026-12-17 run (Thu)
 - 12-15 IT#1 trial (~41 h): 1,801 views, 1,503 reach (+83 since yesterday), 3 shares, 11 saves, 36 likes, 11.3 s, 60.6% skip.
 LESSON: the trial's reach to non-followers has levelled off. If the owner graduates it, followers will see it. Next trial: change ONE thing, the topic-first frame-1 text ("AI ENGINEER INTERVIEW: CUT A $50K AI BILL"), and compare skip with this trial's 60.6%, per psychology 12-17.
+
+## 2026-12-18 run (Fri)
+- 12-15 IT#1 trial (~3 d): 1,837 views, 1,531 reach (+28), 3 shares, 11 saves, 37 likes, 11.4 s, 60.3% skip. Reach is flat, so it looks ungraduated (followers haven't seen it).
+LESSON: no new post for 3 days. The Oracle script is waiting on the owner's hook pick. Apply psychology 12-18: dated contrast hook, no "buy the dip" or trading framing, and an end question about understanding.
