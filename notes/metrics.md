@@ -387,3 +387,7 @@ LESSON: no new post for 3 days. The Oracle script is waiting on the owner's hook
 ## 2026-12-19 run (Sat)
 - 12-15 IT#1 trial: 1,870 views, 1,545 reach (+14), 3 shares, 11 saves, 38 likes. Flat.
 LESSON: 4 days without a post. The Oracle script is ready and waiting on the owner's recording. Don't nag: send a single short line.
+
+## 2026-12-20 run (Sun)
+- No new post since 12-15 (IT#1 trial, flat about 1.5k reach). Sent the owner the past-24h news brief (new mandatory rule §0000): Anthropic joins the Nasdaq-100 Mon 12-21, CoreWeave leaves; Christmas-week market calendar.
+LESSON: 5 days without a post. Owner recordings are the bottleneck; offer a voiceover Reel option so the account doesn't go quiet.
