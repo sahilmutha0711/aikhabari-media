@@ -391,3 +391,9 @@ LESSON: 4 days without a post. The Oracle script is ready and waiting on the own
 ## 2026-12-20 run (Sun)
 - No new post since 12-15 (IT#1 trial, flat about 1.5k reach). Sent the owner the past-24h news brief (new mandatory rule §0000): Anthropic joins the Nasdaq-100 Mon 12-21, CoreWeave leaves; Christmas-week market calendar.
 LESSON: 5 days without a post. Owner recordings are the bottleneck; offer a voiceover Reel option so the account doesn't go quiet.
+
+## 2026-12-21 run (Mon; weekly)
+- 12-20 Micron TRIAL (~15 h, non-followers): 1,635 views, 1,448 reach, 10 shares, 5 saves, 10 likes, 16.2 s avg watch, 48.6% skip.
+- 12-15 IT#1 trial: 1,890 views, 1,547 reach, 3 shares, 11 saves (flat; never graduated).
+WEEK 12-14..12-20: 2 trial Reels, about 3k reach, all non-followers.
+LESSON: the finance contrast hook (SALES +366% / STOCK −6% tiles in frame 1) gave our lowest trial skip (48.6% vs 60%) and the most shares since the resume Reel. Story how-tos still win saves. Keep both formats. Neither trial has been graduated yet; remind the owner once.
