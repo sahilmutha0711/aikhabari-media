@@ -397,3 +397,6 @@ LESSON: 5 days without a post. Owner recordings are the bottleneck; offer a voic
 - 12-15 IT#1 trial: 1,890 views, 1,547 reach, 3 shares, 11 saves (flat; never graduated).
 WEEK 12-14..12-20: 2 trial Reels, about 3k reach, all non-followers.
 LESSON: the finance contrast hook (SALES +366% / STOCK −6% tiles in frame 1) gave our lowest trial skip (48.6% vs 60%) and the most shares since the resume Reel. Story how-tos still win saves. Keep both formats. Neither trial has been graduated yet; remind the owner once.
+| 12-22 | Micron 'record sales, stock fell' TRIAL (39 h) | 1,991 views, reach 1,675, 12 shares, 6 saves, 26 likes, avg watch 15.2 s, skip 51.7% | best shares + watch of the two trials; not graduated |
+| 12-22 | Interview Tuesday #1 TRIAL (7 d) | 1,896 views, reach 1,552, 3 shares, 11 saves, 39 likes, avg watch 11.4 s, skip 60.5% | flat since 12-21; not graduated |
+Line 12-22: finance-explained gets sends (12 vs 3), interview gets saves (11 vs 6). Today's lead idea = chip export bill as the Micron follow-up. OpenAI wedding Reel is finished and awaiting the owner's "post".
