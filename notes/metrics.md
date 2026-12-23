@@ -400,3 +400,6 @@ LESSON: the finance contrast hook (SALES +366% / STOCK −6% tiles in frame 1) g
 | 12-22 | Micron 'record sales, stock fell' TRIAL (39 h) | 1,991 views, reach 1,675, 12 shares, 6 saves, 26 likes, avg watch 15.2 s, skip 51.7% | best shares + watch of the two trials; not graduated |
 | 12-22 | Interview Tuesday #1 TRIAL (7 d) | 1,896 views, reach 1,552, 3 shares, 11 saves, 39 likes, avg watch 11.4 s, skip 60.5% | flat since 12-21; not graduated |
 Line 12-22: finance-explained gets sends (12 vs 3), interview gets saves (11 vs 6). Today's lead idea = chip export bill as the Micron follow-up. OpenAI wedding Reel is finished and awaiting the owner's "post".
+| 12-23 | OpenAI wedding TRIAL (9.5 h) | 863 views, reach 740, 21 shares, 1 save, 6 likes, avg watch 15.0 s, skip 61.1% | most shares of any trial already (2.8% of reach); opening is the weak spot |
+| 12-23 | Micron TRIAL (2.6 d) | 2,029 views, reach 1,693, 12 shares, 6 saves, 30 likes, avg watch 15.1 s, skip 52.1% | flat; not graduated |
+Line 12-23: "AI doing something weird" = sends. But skip is 9 pts worse than Micron: "this is the exact kind of insane thing I was talking about" takes ~3 s before the payoff. Next hook must say the wild fact in the first second.
