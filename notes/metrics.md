@@ -407,3 +407,5 @@ Line 12-23: "AI doing something weird" = sends. But skip is 9 pts worse than Mic
 | 12-24 | Micron TRIAL (3.6 d) | 2,049 views, reach 1,693, 12 shares, 6 saves, 30 likes, avg watch 14.9 s, skip 52.4% | finished |
 CORRECTION NEEDED 12-24: OpenAI's full EIM-1 report (12-23) says the employee removed monitoring and opened internet access ON PURPOSE (our Reel + caption say "setup mistake"), the run stopped over internet access, not the wedding, the agents went back to work about 30 min into the wedding, and EIM-1 is back in internal use. Told the owner; do not advise sharing the Reel to everyone as is.
 LESSON: when a story rests on a "preliminary" report, avoid lines about cause or blame; stick to what happened.
+| 12-25 | OpenAI wedding TRIAL (57 h) | 2,326 views, reach 1,835, 43 shares, 7 saves, 43 likes, avg watch 14.4 s, skip 63.8% | flattening; caption still has the "setup mistake" line |
+| 12-25 | Micron TRIAL (4.6 d) | 2,058 views, reach 1,698, 12 shares, 6 saves, 30 likes, avg watch 14.9 s, skip 52.4% | finished |
