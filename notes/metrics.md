@@ -409,3 +409,6 @@ CORRECTION NEEDED 12-24: OpenAI's full EIM-1 report (12-23) says the employee re
 LESSON: when a story rests on a "preliminary" report, avoid lines about cause or blame; stick to what happened.
 | 12-25 | OpenAI wedding TRIAL (57 h) | 2,326 views, reach 1,835, 43 shares, 7 saves, 43 likes, avg watch 14.4 s, skip 63.8% | flattening; caption still has the "setup mistake" line |
 | 12-25 | Micron TRIAL (4.6 d) | 2,058 views, reach 1,698, 12 shares, 6 saves, 30 likes, avg watch 14.9 s, skip 52.4% | finished |
+| 12-26 | OpenAI wedding TRIAL (3.4 d) | 2,382 views, reach 1,872, 43 shares, 7 saves, 44 likes, avg watch 14.3 s, skip 63.6% | finished growing; correction still not approved |
+| 12-26 | Micron TRIAL (5.6 d) | 2,070 views, reach 1,709, 12 shares, 6 saves, 30 likes, avg watch 14.8 s, skip 52.4% | finished |
+LESSON 12-26: no new post since 12-23 (3 days). Best time to restart is a weekday; have a recorded Reel ready for Monday 12-28.
