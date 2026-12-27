@@ -412,3 +412,5 @@ LESSON: when a story rests on a "preliminary" report, avoid lines about cause or
 | 12-26 | OpenAI wedding TRIAL (3.4 d) | 2,382 views, reach 1,872, 43 shares, 7 saves, 44 likes, avg watch 14.3 s, skip 63.6% | finished growing; correction still not approved |
 | 12-26 | Micron TRIAL (5.6 d) | 2,070 views, reach 1,709, 12 shares, 6 saves, 30 likes, avg watch 14.8 s, skip 52.4% | finished |
 LESSON 12-26: no new post since 12-23 (3 days). Best time to restart is a weekday; have a recorded Reel ready for Monday 12-28.
+| 12-27 | OpenAI wedding TRIAL (4.4 d) | 2,419 views, reach 1,897, 43 shares, 7 saves, 45 likes, avg watch 14.3 s, skip 63.3% | finished; correction still not approved |
+| 12-27 | Micron TRIAL (6.6 d) | 2,080 views, reach 1,716, 12 shares, 6 saves, 31 likes, avg watch 14.8 s, skip 52.5% | finished |
