@@ -414,3 +414,10 @@ LESSON: when a story rests on a "preliminary" report, avoid lines about cause or
 LESSON 12-26: no new post since 12-23 (3 days). Best time to restart is a weekday; have a recorded Reel ready for Monday 12-28.
 | 12-27 | OpenAI wedding TRIAL (4.4 d) | 2,419 views, reach 1,897, 43 shares, 7 saves, 45 likes, avg watch 14.3 s, skip 63.3% | finished; correction still not approved |
 | 12-27 | Micron TRIAL (6.6 d) | 2,080 views, reach 1,716, 12 shares, 6 saves, 31 likes, avg watch 14.8 s, skip 52.5% | finished |
+
+## 2026-12-28 run (Mon; weekly)
+| 12-28 | OpenAI wedding TRIAL (5.4 d) | 2,450 views, reach 1,925, 44 shares, 7 saves, 46 likes, avg watch 14.4 s, skip 63.2% | finished; correction still not approved |
+| 12-28 | Micron TRIAL (7.6 d) | 2,084 views, reach 1,716, 12 shares, 6 saves, 31 likes, avg watch 14.8 s, skip 52.4% | finished |
+WEEK 12-21..12-27: 1 trial Reel posted (goal 3). Sends up (44 vs 12), opening worse (63% vs 52% skip).
+LESSON: pair Micron's dated-contrast opening with a story people want to forward. Today's pick: chip bill ("Thursday: I'll sign it. Sunday: I won't. It becomes law anyway").
+BRIEF CHECK: 12-27 brief stated the chip bill status without searching it, and Trump had posted about it on 12-27. Search every status line before writing it.
