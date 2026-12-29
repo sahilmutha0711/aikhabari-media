@@ -421,3 +421,8 @@ LESSON 12-26: no new post since 12-23 (3 days). Best time to restart is a weekda
 WEEK 12-21..12-27: 1 trial Reel posted (goal 3). Sends up (44 vs 12), opening worse (63% vs 52% skip).
 LESSON: pair Micron's dated-contrast opening with a story people want to forward. Today's pick: chip bill ("Thursday: I'll sign it. Sunday: I won't. It becomes law anyway").
 BRIEF CHECK: 12-27 brief stated the chip bill status without searching it, and Trump had posted about it on 12-27. Search every status line before writing it.
+
+## 2026-12-29 run (Tue, Interview Tuesday)
+| 12-29 | OpenAI wedding TRIAL (6.4 d) | 2,476 views, reach 1,943, 45 shares, 7 saves, 47 likes, avg watch 14.4 s, skip 63.0% | finished; correction still not approved |
+LESSON: 12-28 finance script said "on Monday morning, Nvidia fell"; Nvidia then erased the loss and closed flat. Never write a stock script on an intraday move: wait for the close, or say the closing price.
+No new post since 12-23 (6 days).
