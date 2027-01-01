@@ -435,3 +435,7 @@ No new post since 12-23 (7 days). Interview Tuesday $1-car script delivered 12-2
 | 12-31 | OpenAI wedding TRIAL (8.4 d) | 2,505 views, reach 1,959, 46 shares, 7 saves, 47 likes | past 7-day window; correction still not approved |
 No new post since 12-23 (8 days). Scripts waiting to be recorded: $1 car (12-29), Gemini theft (12-30).
 FACT CHECK: 12-30 script listed "the FBI is investigating" as confirmed. It is an FT report; the FBI would neither confirm nor deny. Say "reportedly".
+
+## 2027-01-01 run (Fri)
+| 01-01 | OpenAI wedding TRIAL (9.4 d) | 2,510 views, reach 1,961, 46 shares, 7 saves, 47 likes | finished; stop tracking daily; correction still not approved |
+No new post since 12-23 (9 days). Scripts waiting: $1 car (12-29), Gemini theft (12-30), AI laws (12-31).
