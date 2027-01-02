@@ -439,3 +439,6 @@ FACT CHECK: 12-30 script listed "the FBI is investigating" as confirmed. It is a
 ## 2027-01-01 run (Fri)
 | 01-01 | OpenAI wedding TRIAL (9.4 d) | 2,510 views, reach 1,961, 46 shares, 7 saves, 47 likes | finished; stop tracking daily; correction still not approved |
 No new post since 12-23 (9 days). Scripts waiting: $1 car (12-29), Gemini theft (12-30), AI laws (12-31).
+
+## 2027-01-02 run (Sat)
+No post inside the 7-day window (last post 12-23, 10 days ago), so no new insights pulled. Scripts waiting: $1 car (Interview Tuesday 01-05), Gemini theft, AI laws, $1,000 in 2026.
